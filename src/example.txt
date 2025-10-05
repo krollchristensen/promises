@@ -1,0 +1,2 @@
+indhold af filen --> prøv at hente en stor fil og se resultatet af promises
+og lav en ny console.log('bla bla'); efter console.log(data);
